@@ -1,0 +1,8 @@
+config.json
+predator-data.json
+inbox/
+app.log
+build/
+__pycache__/
+*.pyc
+Predator.exe

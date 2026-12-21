@@ -1,0 +1,12 @@
+{
+  "host": "0.0.0.0",
+  "port": 8755,
+  "serverUrl": "http://127.0.0.1:8755",
+  "token": "predator-local",
+  "wowRoot": "C:\\Path\\To\\WoW",
+  "combatLog": "C:\\Path\\To\\WoW\\Logs\\WoWCombatLog.txt",
+  "inbox": "inbox\\live.json",
+  "telemetryTimeoutSec": 15,
+  "nearbyDistance": 40,
+  "nearbyYards": 40
+}

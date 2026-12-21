@@ -1,0 +1,6 @@
+flask
+mss
+pillow
+pyinstaller
+pystray
+pywin32
